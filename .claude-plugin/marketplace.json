@@ -1,0 +1,8 @@
+{
+  "name": "paper-flow",
+  "owner": { "name": "ryukoyat-cmyk" },
+  "description": "논문 한국어 번역 워크플로우",
+  "plugins": [
+    { "name": "paperflow", "source": "./", "description": "논문 전체를 한국어로 번역해 MD와 PDF를 만든다" }
+  ]
+}

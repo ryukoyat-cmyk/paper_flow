@@ -1,0 +1,8 @@
+{
+  "name": "paperflow",
+  "version": "1.0.0",
+  "description": "영어 논문을 표·그림·참고문헌까지 한국어로 번역해 MD와 PDF를 만든다 (제미나이 번역, 코덱스 검토)",
+  "author": { "name": "ryukoyat-cmyk" },
+  "repository": "https://github.com/ryukoyat-cmyk/paper_flow",
+  "keywords": ["translation", "paper", "korean", "codex", "antigravity"]
+}

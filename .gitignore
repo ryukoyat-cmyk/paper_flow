@@ -1,0 +1,10 @@
+# 논문 원문, 번역 결과, 작업 기록은 저장소에 올리지 않는다.
+paperflow_runs/
+번역결과/
+inputs/
+runs/
+*.pdf
+*.png
+*.tsv
+.env*
+.claude/
